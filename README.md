@@ -6,6 +6,7 @@
 [![Public Content Check](https://github.com/dgcosenza/caddy-docker/actions/workflows/public-check.yml/badge.svg)](https://github.com/dgcosenza/caddy-docker/actions/workflows/public-check.yml)
 [![Static Security](https://github.com/dgcosenza/caddy-docker/actions/workflows/static-security.yml/badge.svg)](https://github.com/dgcosenza/caddy-docker/actions/workflows/static-security.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dgcosenza/caddy-docker/badge)](https://scorecard.dev/viewer/?uri=github.com/dgcosenza/caddy-docker)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18138/badge)](https://www.bestpractices.dev/projects/18138)
 
 [![Trivy + Grype CVEs](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcaddy%2Fcves.json&logo=trivy&logoColor=white)](https://github.com/dgcosenza/caddy-docker/security/code-scanning)
 [![Supply Chain: Cosign + SLSA L3 + SBOM](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcaddy%2Fsupply-chain.json)](https://github.com/dgcosenza/caddy-docker/attestations)
