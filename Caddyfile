@@ -1,0 +1,12 @@
+{
+	admin 127.0.0.1:2019
+	auto_https off
+}
+
+:8080 {
+	handle /healthz {
+		respond "OK" 200
+	}
+
+	respond "Caddy (FNX Labs)" 200
+}
