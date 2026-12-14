@@ -25,7 +25,12 @@ RUN set -eux; \
     go get \
         golang.org/x/crypto@latest \
         golang.org/x/net@latest \
-        golang.org/x/sys@latest; \
+        golang.org/x/sys@latest \
+        github.com/klauspost/compress@latest \
+        go.opentelemetry.io/otel@latest \
+        go.opentelemetry.io/otel/sdk@latest \
+        go.opentelemetry.io/otel/sdk/log@latest \
+        go.opentelemetry.io/otel/trace@latest; \
     go mod tidy; \
     CGO_ENABLED=0 GOOS="${TARGETOS}" GOARCH="${TARGETARCH}" \
         go build -trimpath -ldflags="-s -w" -o /out/caddy ./cmd/caddy; \
