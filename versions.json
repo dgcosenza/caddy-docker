@@ -22,10 +22,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
-  "build_date": "2026-12-15",
-  "built_at_utc": "2026-12-15T01:29:32Z",
-  "image_digest": "dgcosenza/caddy@sha256:6f8a1c59213d7b2bf6d073991b475aa3c7951728acde8a9faae8b46cf6f22803",
-  "ghcr_digest": "ghcr.io/dgcosenza/caddy@sha256:6f8a1c59213d7b2bf6d073991b475aa3c7951728acde8a9faae8b46cf6f22803",
+  "build_date": "2026-12-16",
+  "built_at_utc": "2026-12-16T02:15:45Z",
+  "image_digest": "dgcosenza/caddy@sha256:e30083c69ece9a80e7f2417093bdc60c08e33a909529a6202d101f8792be46a9",
+  "ghcr_digest": "ghcr.io/dgcosenza/caddy@sha256:e30083c69ece9a80e7f2417093bdc60c08e33a909529a6202d101f8792be46a9",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
@@ -33,6 +33,7 @@
     "CVE-2026-119373",
     "CVE-2026-119374",
     "CVE-2026-119379",
+    "CVE-2026-119586",
     "CVE-2026-12064",
     "CVE-2026-16742",
     "CVE-2026-54369",
@@ -41,6 +42,7 @@
     "CVE-2026-78409",
     "CVE-2026-78410",
     "CVE-2026-8458",
+    "CVE-2026-91094",
     "CVE-2026-9538"
   ]
 }
