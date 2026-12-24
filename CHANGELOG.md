@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/caddy` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [2.11.9] - 2026-12-24
+
+### Automated Daily Build
+- Verified components: Caddy `2.11.9`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (22 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/caddy@sha256:a28c212455779c60f9ecf2151940039a8576203e6568ebdec9bd768b48abd933` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [2.11.9] - 2026-12-23
 
 ### Automated Daily Build
