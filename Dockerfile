@@ -23,14 +23,14 @@ WORKDIR /src
 RUN set -eux; \
     git clone --depth 1 --branch "v${CADDY_VERSION}" https://github.com/caddyserver/caddy.git /src; \
     go get \
-        golang.org/x/crypto@latest \
-        golang.org/x/net@latest \
-        golang.org/x/sys@latest \
-        github.com/klauspost/compress@latest \
-        go.opentelemetry.io/otel@latest \
-        go.opentelemetry.io/otel/sdk@latest \
-        go.opentelemetry.io/otel/sdk/log@latest \
-        go.opentelemetry.io/otel/trace@latest; \
+        golang.org/x/crypto@v0.62.0 \
+        golang.org/x/net@v0.65.0 \
+        golang.org/x/sys@v0.51.0 \
+        github.com/klauspost/compress@v1.21.0 \
+        go.opentelemetry.io/otel@v1.48.0 \
+        go.opentelemetry.io/otel/sdk@v1.48.0 \
+        go.opentelemetry.io/otel/sdk/log@v1.48.0 \
+        go.opentelemetry.io/otel/trace@v1.48.0; \
     go mod tidy; \
     CGO_ENABLED=0 GOOS="${TARGETOS}" GOARCH="${TARGETARCH}" \
         go build -trimpath -ldflags="-s -w" -o /out/caddy ./cmd/caddy; \
