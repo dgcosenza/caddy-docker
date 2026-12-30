@@ -59,15 +59,15 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Caddy | `2.11.9` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 57.4 MB, arm64: 56.0 MB` |
-| Last verified build (UTC) | `2026-12-29` |
-| Published multi-arch digest | `dgcosenza/caddy@sha256:1ecd37cabd8a83ad63ff05f0188e0ce5305c2fb7feb79ded581bd5bbc414bb61` |
-| GHCR mirror | `ghcr.io/dgcosenza/caddy@sha256:1ecd37cabd8a83ad63ff05f0188e0ce5305c2fb7feb79ded581bd5bbc414bb61` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/caddy@sha256:1ecd37cabd8a83ad63ff05f0188e0ce5305c2fb7feb79ded581bd5bbc414bb61` |
+| Compressed size (per arch) | `amd64: 57.5 MB, arm64: 56.1 MB` |
+| Last verified build (UTC) | `2026-12-30` |
+| Published multi-arch digest | `dgcosenza/caddy@sha256:2f35313b679ca08622a558741de33cd742d21faf88c3c2efca3cf3a44a7f1c1c` |
+| GHCR mirror | `ghcr.io/dgcosenza/caddy@sha256:2f35313b679ca08622a558741de33cd742d21faf88c3c2efca3cf3a44a7f1c1c` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/caddy@sha256:2f35313b679ca08622a558741de33cd742d21faf88c3c2efca3cf3a44a7f1c1c` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (23 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-116587`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715` (+12 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-116587`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715` (+13 more in CI artifacts).
 <!-- versions:end -->
 
 ---
