@@ -1,1 +1,1 @@
-Hardened multi-arch Caddy v2 reverse proxy compiled from Go source on Debian 13 (0 fixable CVEs).
+Web server & reverse proxy with automatic HTTPS and HTTP/3 (Caddy v2). Rootless Debian 13, 0 CVEs.
