@@ -31,7 +31,9 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
-A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Caddy v2](https://caddyserver.com/) — modern web server and automatic HTTPS / HTTP/3 reverse proxy compiled from official Go source. Maintained by **Daniel G. Cosenza from FNX Labs**.
+> **What it is for (Web & Reverse Proxy):** Fast web server and reverse proxy with automatic Let's Encrypt HTTPS certificates, HTTP/3 support, and concise Caddyfile configuration.
+
+A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Caddy v2](https://caddyserver.com/) - modern web server and automatic HTTPS / HTTP/3 reverse proxy compiled from official Go source. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/caddy`](https://hub.docker.com/r/dgcosenza/caddy)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/caddy`](https://github.com/dgcosenza/caddy-docker/pkgs/container/caddy) (identical signed multi-arch digest)
@@ -84,7 +86,7 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/caddy`), **GHC
 | `2` | Moving | Latest verified Caddy v2 build. |
 | `latest` | Moving | Latest verified Caddy build. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
@@ -196,5 +198,5 @@ docker buildx build \
 
 ## License
 
-- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/caddy-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Upstream application (Caddy):** `Apache-2.0` — see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/caddy-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/caddyserver/caddy/blob/master/LICENSE).
+- **Packaging, Dockerfile, scripts, and CI workflows:** [MIT License](https://github.com/dgcosenza/caddy-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Upstream application (Caddy):** `Apache-2.0` - see [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/caddy-docker/blob/main/THIRD-PARTY-NOTICES.md) and [upstream license](https://github.com/caddyserver/caddy/blob/master/LICENSE).
