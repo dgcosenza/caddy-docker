@@ -62,10 +62,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 57.5 MB, arm64: 56.1 MB` |
-| Last verified build (UTC) | `2027-01-01` |
-| Published multi-arch digest | `dgcosenza/caddy@sha256:10c14ae986c0989d13ef4cea986d96d8f4b1bb196afefb307bcb65c0150c48b0` |
-| GHCR mirror | `ghcr.io/dgcosenza/caddy@sha256:10c14ae986c0989d13ef4cea986d96d8f4b1bb196afefb307bcb65c0150c48b0` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/caddy@sha256:10c14ae986c0989d13ef4cea986d96d8f4b1bb196afefb307bcb65c0150c48b0` |
+| Last verified build (UTC) | `2027-01-02` |
+| Published multi-arch digest | `dgcosenza/caddy@sha256:3172155eed382b0c60edbd95c0d41bc36cef3f7046d4ff57094752005bd5321f` |
+| GHCR mirror | `ghcr.io/dgcosenza/caddy@sha256:3172155eed382b0c60edbd95c0d41bc36cef3f7046d4ff57094752005bd5321f` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/caddy@sha256:3172155eed382b0c60edbd95c0d41bc36cef3f7046d4ff57094752005bd5321f` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (23 upstream-unfixed) |
 
